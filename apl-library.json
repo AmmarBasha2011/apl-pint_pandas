@@ -1,20 +1,20 @@
 {
-  "name": "pint_pandas",
-  "package": "Pint-Pandas",
-  "version": "1.0.0",
-  "title": "مكتبة pint_pandas — مكتبة pint_pandas للغة APL للغة APL",
-  "description": "مكتبة pint_pandas للغة APL. كلمات عربية للغة APL تلف حزمة pint_pandas.",
-  "entry": "pint_pandas_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Pint-Pandas"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pint_pandas"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pint_pandas"
+ "name": "pint_pandas",
+ "package": "Pint-Pandas",
+ "version": "1.0.0",
+ "title": "مكتبة pint_pandas للغة APL",
+ "description": "مكتبة pint_pandas للغة APL. كلمات عربية للغة APL تلف حزمة pint_pandas.",
+ "entry": "pint_pandas_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Pint-Pandas"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pint_pandas"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pint_pandas"
 }
